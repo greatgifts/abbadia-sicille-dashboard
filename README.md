@@ -5,4 +5,4 @@ Pagina statica servita da GitHub Pages. Legge in diretta il foglio Google pubbli
 - `settimane` e `keyword_confronto`: scritti ogni giorno dallo script Google Ads "Export dati su Sheet" (codice in `~/Performance Google Ads/_shared/scripts/ads-export-to-sheets.js`).
 - `prenotazioni_scidoo` e `preventivi_scidoo`: scritti ogni lunedì dalla routine `abbadia-monitoraggio-settimanale`.
 
-Nessun build: si modifica `index.html` e si fa push su `main`.
+Nessun build: si modifica `index.html` e si fa push su `master`.
